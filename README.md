@@ -9,6 +9,7 @@ libarray management system is a software application used to manage library reco
 4) teachers:
 5) staff:
 6) management:
+
 ## user story:
 |US-1| As an student i want to reg on the system so that i can access library services|
 |US-2| As an student i want to search for books so that i can find required books|
@@ -16,6 +17,7 @@ libarray management system is a software application used to manage library reco
 |US-4| As an student i want to borrow books so i can can read them|
 |US-5| As an librarian i want to update book details so that record remain correct|
 |US-6| As an management i want to monitor library activities so that i can manage library properly|
+
 ## Acceptance Criteria
 US-1:Student Reg
 **Given** The student is on reg page
@@ -41,6 +43,21 @@ US-6: Add books
 **Given** Librarian is login
 **When** The book details are entered
 **Then** The system add a new book
+
+## Definition of Ready(DoR)
+ -Description is clear 
+ -Acceptance criteria are Defined.
+ -Story is estimated
+ -Dependencies are identified.
+ -story is prioritized
+ 
+ ## Definition of Done(DOD)
+ -Coding is completed.
+ -code is reviewed
+ -Unit testing is completed
+ -Quality testing is passed
+ -Documentation is updated
+ -Feature is deployed to staging
 
 
 
